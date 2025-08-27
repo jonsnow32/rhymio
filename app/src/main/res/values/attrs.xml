@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <attr name="itemCoverSize" />
+  <attr name="navBackground" format="reference|color" />
+  <attr name="appBackground" format="reference|color" />
+  <attr name="itemCoverSize" format="dimension" />
+  <attr name="itemCorner" format="dimension" />
 </resources>

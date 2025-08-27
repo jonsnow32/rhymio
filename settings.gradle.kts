@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MultipleAdapter"
+rootProject.name = "Rhymio"
 include(":app")
- 

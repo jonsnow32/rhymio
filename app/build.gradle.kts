@@ -1,6 +1,7 @@
 plugins {
   alias(libs.plugins.android.application)
   alias(libs.plugins.kotlin.android)
+  alias(libs.plugins.kotlinx.serialization)
 }
 
 
@@ -9,11 +10,11 @@ val gitCount = execute("git", "rev-list", "--count", "HEAD").toInt()
 val version = "1.0.$gitCount"
 
 android {
-  namespace = "jonsnow.cloud.app.multipleadapter"
+  namespace = "jonsnow.rhymio"
   compileSdk = 36
 
   defaultConfig {
-    applicationId = "jonsnow.cloud.app.multipleadapter"
+    applicationId = "jonsnow.rhymio"
     minSdk = 24
     targetSdk = 36
     versionCode = gitCount
@@ -36,10 +37,22 @@ android {
   kotlinOptions {
     jvmTarget = "11"
   }
+
+  buildFeatures {
+    buildConfig = true
+    viewBinding = true
+  }
 }
 
 dependencies {
   implementation(libs.bundles.androidx)
+  implementation(libs.bundles.media3)
+  implementation(libs.kotlin.reflect)
+  implementation(libs.bundles.kotlinx)
+  implementation(libs.bundles.firebase)
+  implementation (libs.bundles.koin)
+  implementation(libs.filekache)
+  implementation(libs.bundles.coil)
 }
 
 fun execute(vararg command: String): String = providers.exec {

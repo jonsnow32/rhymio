@@ -1,6 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Theme.MultipleAdapter" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+    <style name="Theme.MultipleAdapter" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
         <!-- Primary brand color. -->
         <item name="colorPrimary">@color/purple_500</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
@@ -12,5 +12,12 @@
         <!-- Status bar color. -->
         <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
         <!-- Customize your theme here. -->
+
+
+      <item name="appBackground">?colorSurface</item>
+      <item name="navBackground">?colorSurfaceContainer</item>
+
+      <item name="itemCoverSize">96dp</item>
+      <item name="itemCorner">8dp</item>
     </style>
 </resources>
